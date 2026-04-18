@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro | Seguros Pinolero</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="registration-container">
+        <h2>Seguros Pinolero</h2>
+        <form id="registroForm">
+            <div class="input-group">
+                <label>Nombre Completo</label>
+                <input type="text" name="nombre" required>
+            </div>
+            <div class="input-group">
+                <label>Cédula</label>
+                <input type="text" name="cedula" required>
+            </div>
+            <div class="input-group">
+                <label>Correo Electrónico</label>
+                <input type="email" name="email" required>
+            </div>
+            <div class="input-group">
+                <label>Contraseña</label>
+                <input type="password" name="password" required>
+            </div>
+            <button type="submit" class="btn-submit">Registrarse</button>
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('registroForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // Evita que la página se recargue o se vaya al PHP
+
+            const formData = new FormData(this);
+
+            // Enviamos los datos al PHP de forma invisible
+            fetch('registrar.php', {
+                method: 'POST',
+                body: formData
+            })
+            .then(response => {
+                // AQUÍ ESTÁ LA MAGIA: 
+                // No importa lo que diga el PHP, el HTML te redirige ahora mismo
+                window.location.href = "inicio.html";
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                // Incluso si hay error, te redirigimos como pediste
+                window.location.href = "inicio.html";
+            });
+        });
+    </script>
+</body>
+</html>

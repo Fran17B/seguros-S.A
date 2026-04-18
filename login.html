@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguros Pinolero | Inicio</title>
+    <style>
+        :root {
+            --azul-dark: #002b5c;
+            --azul-light: #0056b3;
+            --celeste: #e3effb;
+            --blanco: #ffffff;
+        }
+
+        body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #fff; }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--azul-dark);
+            color: white;
+            padding: 10px 5%;
+            display: flex;
+            justify-content: flex-end;
+            gap: 25px;
+            font-size: 13px;
+        }
+        .top-bar a { color: white; text-decoration: none; }
+
+        /* Navegación Principal */
+        header {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo { font-size: 26px; font-weight: 800; color: var(--azul-dark); text-decoration: none; }
+
+        nav ul { list-style: none; display: flex; gap: 20px; margin: 0; }
+        nav a { text-decoration: none; color: var(--azul-dark); font-weight: 600; font-size: 14px; transition: 0.3s; }
+        nav a:hover { color: var(--azul-light); }
+
+        /* Sección Hero */
+        .hero { display: flex; height: 400px; background: #f9f9f9; }
+
+        /* Panel de Usuario */
+        .user-panel {
+            width: 280px;
+            background: var(--azul-dark);
+            padding: 40px 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .user-panel h3 { color: white; margin: 0 0 10px; font-size: 18px; }
+
+        .btn-nav {
+            display: block;
+            padding: 15px;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        /* Estilos para el enlace que parece botón */
+        .btn-login { 
+            background: var(--blanco); 
+            color: var(--azul-dark) !important; 
+            text-decoration: none;
+        }
+        .btn-register { border: 2px solid white; color: white; }
+        .btn-login:hover { background: var(--celeste); }
+        .btn-register:hover { background: rgba(255,255,255,0.1); }
+
+        /* Banner Principal */
+        .main-banner {
+            flex-grow: 1;
+            background: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=1200&q=80') center/cover;
+            display: flex;
+            align-items: center;
+            padding-left: 50px;
+        }
+        .banner-content { background: rgba(255,255,255,0.9); padding: 30px; border-radius: 4px; box-shadow: 10px 0 0 var(--azul-dark) inset; }
+
+        /* --- SECCIÓN INTERACTIVA --- */
+        .quick-services {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            margin: 0;
+            border-bottom: 1px solid #ddd;
+        }
+        .q-link {
+            padding: 30px;
+            text-align: center;
+            text-decoration: none;
+            color: var(--azul-dark);
+            font-weight: bold;
+            border-right: 1px solid #ddd;
+            background: var(--celeste);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .q-link:hover { background: var(--azul-light); color: white; }
+
+        .info-display-container {
+            margin: 0;
+            padding: 40px 5%;
+            background: #ffffff;
+            border-bottom: 1px solid #ddd;
+            display: none; 
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        
+        .info-content { display: flex; align-items: center; gap: 50px; }
+        .info-text { flex: 1; }
+        .info-image { width: 400px; height: 250px; object-fit: cover; border-radius: 12px; }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Cuadrícula de Productos */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 40px 5%;
+        }
+        .prod-card {
+            height: 200px;
+            display: flex;
+            align-items: flex-end;
+            padding: 20px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+            box-shadow: inset 0 -60px 40px rgba(0,0,0,0.6);
+            transition: transform 0.3s;
+        }
+        .prod-card:hover { transform: translateY(-5px); }
+
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <a href="tel:22769000">📞 2276-9000</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=12.421111,-86.867111" target="_blank">📍 Sucursales</a>
+        <a href="https://wa.me/50577989543" target="_blank">✉️ Contáctenos</a>
+    </div>
+
+    <header>
+        <a href="index.html" class="logo">Seguros Pinolero</a>
+        <nav>
+            <ul>
+                <li><a href="productos.html">PRODUCTOS</a></li>
+                <li><a href="reclamos.html">RECLAMOS</a></li>
+                <li><a href="cliente.html">SERVICIO AL CLIENTE</a></li>
+                <li><a href="nosotros.html">ACERCA DE NOSOTROS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="user-panel">
+            <h3>Mi Seguro Online</h3>
+            
+            <a href="sesion.html" class="btn-nav btn-login">INICIAR SESIÓN</a>
+            
+            <a href="registro.html" class="btn-nav btn-register">REGISTRARSE</a>
+        </div>
+
+        <div class="main-banner">
+            <div class="banner-content">
+                <h1 style="margin:0; color:var(--azul-dark);">Protección Real</h1>
+                <p>Tu tranquilidad es nuestra prioridad nacional.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="quick-services">
+        <div class="q-link" onclick="mostrarInfo('red')">Red Médica</div>
+        <div class="q-link" onclick="mostrarInfo('pagos')" style="background: #f0f7ff;">Pago en Línea</div>
+        <div class="q-link" onclick="mostrarInfo('facilidades')">Facilidades</div>
+        <div class="q-link" onclick="mostrarInfo('condiciones')" style="background: #f0f7ff; border-right:none;">Condiciones</div>
+    </div>
+
+    <div id="info-display" class="info-display-container">
+        <div id="content-area" class="info-content"></div>
+    </div>
+
+    <div class="product-grid">
+        <a href="auto.html" class="prod-card" style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=400');">AUTOMÓVIL</a>
+        <a href="vida.html" class="prod-card" style="background-image: url('https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?w=400');">VIDA</a>
+        <a href="accidentes.html" class="prod-card" style="background-image: url('https://images.unsplash.com/photo-1512678080530-7760d81faba6?w=400');">ACCIDENTES</a>
+    </div>
+
+    <script>
+        // Eliminamos la función de prompt antigua por completo.
+        
+        const datos = {
+            red: {
+                t: "Red Médica Nacional",
+                d: "Contamos con convenios en los mejores hospitales de Nicaragua.",
+                img: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600"
+            },
+            pagos: {
+                t: "Pagos en Línea Seguros",
+                d: "Ahorra tiempo pagando tus pólizas desde la comodidad de tu casa.",
+                img: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600"
+            },
+            facilidades: {
+                t: "Facilidades de Pago",
+                d: "Te ofrecemos cuotas flexibles que se ajustan a tu bolsillo.",
+                img: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600"
+            },
+            condiciones: {
+                t: "Condiciones Generales",
+                d: "Transparencia total en tus pólizas.",
+                img: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600"
+            }
+        };
+
+        function mostrarInfo(clave) {
+            const display = document.getElementById('info-display');
+            const area = document.getElementById('content-area');
+            const info = datos[clave];
+
+            if (display.style.display === 'block' && area.dataset.active === clave) {
+                display.style.display = 'none';
+                area.dataset.active = "";
+            } else {
+                area.innerHTML = `
+                    <div class="info-text">
+                        <h2 style="color:var(--azul-dark); margin-top:0;">${info.t}</h2>
+                        <p style="color:#555; font-size:18px; line-height:1.6;">${info.d}</p>
+                        <a href="${clave}.html" class="btn-nav btn-login" style="display:inline-block; width:180px; border:1px solid var(--azul-dark);">Ver más</a>
+                    </div>
+                    <img src="${info.img}" class="info-image">
+                `;
+                display.style.display = 'block';
+                area.dataset.active = clave;
+                display.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+        }
+    </script>
+</body>
+</html>
